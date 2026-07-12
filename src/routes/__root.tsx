@@ -51,7 +51,7 @@ function RootDocument() {
   const { activeTheme } = Route.useLoaderData();
 
   return (
-    <html lang='en' suppressHydrationWarning data-theme={activeTheme}>
+    <html dir='rtl' lang='en' suppressHydrationWarning data-theme={activeTheme}>
       <head>
         <HeadContent />
         <script
