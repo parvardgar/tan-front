@@ -69,7 +69,7 @@ export default function NotificationsPage() {
         ) : undefined
       }
     >
-      <Tabs defaultValue='all'>
+      <Tabs dir="rtl" defaultValue='all'>
         <TabsList>
           <TabsTrigger value='all'>All ({notifications.length})</TabsTrigger>
           <TabsTrigger value='unread'>Unread ({unreadNotifications.length})</TabsTrigger>

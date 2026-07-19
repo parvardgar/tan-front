@@ -94,3 +94,21 @@
   /* Apply the reveal animation */
   animation: reveal 0.4s ease-in-out forwards;
 }
+
+
+html[dir="rtl"] {
+    direction: rtl;
+}
+
+.keep-ltr,
+code,
+pre {
+    direction: ltr;
+    unicode-bidi: embed;
+}
+
+input[type="email"],
+input[type="url"],
+input[type="tel"] {
+    direction: ltr;
+}
